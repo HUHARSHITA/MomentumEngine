@@ -1,0 +1,17 @@
+{
+    "_settings": {
+        "theme": "dark"
+    },
+    "2026-01-01": {
+        "habits": {
+            "Journaling": false,
+            "Exercise": false,
+            "Repository": true,
+            "SkinCare": true,
+            "Study for 3 hours": false,
+            "Bath": true,
+            "VibeCode / Code": true
+        },
+        "tasks": []
+    }
+}
